@@ -1,3 +1,15 @@
-# 필요한 파이썬 패키지를 한 줄에 하나씩 씁니다. 예:
-# pandas
-# matplotlib
+# Experiment Atlas — 직접 쓰는 패키지와 검증한 버전
+#
+# 검증 환경: Python 3.11.16, macOS (Apple Silicon), 2026-12-09
+#   새 가상환경에 이 파일만 설치한 뒤 테스트 전체와 앱 실행, 브라우저 감사를 통과했다.
+# 설치:      python3.11 -m venv .venv && .venv/bin/pip install -r requirements.txt
+# 간접 의존성까지 똑같이 맞추려면 requirements-lock.txt 를 쓴다.
+# 외부 API, API Key, 유료 서비스는 쓰지 않는다.
+
+numpy==2.4.6          # 수치 계산
+pandas==3.1.2         # 표 데이터, CSV
+scipy==1.17.1         # 정규분포 (획득 함수)
+scikit-learn==1.9.1   # Gaussian Process 회귀, 교차검증
+plotly==7.2.0         # 그래프
+streamlit==1.68.0     # 웹 화면
+pytest==9.2.0         # 자동화 테스트

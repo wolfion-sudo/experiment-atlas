@@ -1,0 +1,30 @@
+# Experiment Atlas 화면 설정. 프로젝트 폴더에서 `streamlit run app.py` 로 실행할 때 적용된다.
+
+[theme]
+base = "dark"
+primaryColor = "#56C8B3"
+backgroundColor = "#0B1018"
+secondaryBackgroundColor = "#121A26"
+textColor = "#E7EDF5"
+linkColor = "#56C8B3"
+borderColor = "#232D3C"
+dataframeBorderColor = "#1E2836"
+dataframeHeaderBackgroundColor = "#121A26"
+codeBackgroundColor = "#121A26"
+font = "Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', Arial, sans-serif"
+headingFont = "Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', Arial, sans-serif"
+codeFont = "'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace"
+baseFontSize = 14
+baseRadius = "6px"
+showWidgetBorder = true
+showSidebarBorder = true
+
+[theme.sidebar]
+backgroundColor = "#0B1018"
+secondaryBackgroundColor = "#121A26"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

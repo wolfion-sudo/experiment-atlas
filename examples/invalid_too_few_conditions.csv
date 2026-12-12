@@ -1,0 +1,9 @@
+run_id,feed_rate_mL_min,drop_height_mm,target_size_yield_pct,data_source
+1,4.3,79.0,28.0,SYNTHETIC (not real data)
+2,7.8,63.0,51.5,SYNTHETIC (not real data)
+3,5.0,90.0,41.2,SYNTHETIC (not real data)
+4,7.0,78.0,75.4,SYNTHETIC (not real data)
+5,4.3,79.0,31.5,SYNTHETIC (not real data)
+6,7.8,63.0,54.4,SYNTHETIC (not real data)
+7,5.0,90.0,38.3,SYNTHETIC (not real data)
+8,7.0,78.0,75.6,SYNTHETIC (not real data)

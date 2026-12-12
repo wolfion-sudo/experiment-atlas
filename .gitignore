@@ -1,9 +1,45 @@
-# GitHub에 올리지 않을 파일: API 키, 개인 인증 정보, 임시 파일
+# 가상환경
+.venv/
+venv/
+env/
+
+# Python 캐시와 빌드 산출물
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# 로컬 설정과 비밀 정보 (저장소에 넣지 않는다. 강의 템플릿의 항목 포함)
 .env
+.env.*
 *.env
 credentials.json
 token.json
 client_secret*.json
-__pycache__/
-.ipynb_checkpoints/
+.streamlit/secrets.toml
+.claude/
+.idea/
+.vscode/
+
+# 운영체제·편집기 임시 파일
 .DS_Store
+Thumbs.db
+*.swp
+*.log
+
+# 앱에서 내려받은 결과물과 제출용 묶음 (실제 데이터가 섞여 들어오지 않게)
+*_updated.csv
+*_history.csv
+*_recommendations.csv
+*_measured_vs_predicted.csv
+*_report.md
+virtual_lab_*.csv
+benchmark_*.csv
+*.zip
+*.mp4
+*.mov
